@@ -158,10 +158,11 @@ export default function Footer() {
             © {new Date().getFullYear()} The Haveli Resort, Karera. All rights
             reserved.
           </p>
-          <div className="flex items-center gap-2 text-gray-500 text-xs">
-            <span>Made with</span>
-            <Heart size={12} className="text-[var(--accent)] fill-current" />
-            <span>for exceptional hospitality</span>
+          <div className="flex flex-col items-center md:items-end gap-1 text-gray-500 text-[10px] font-mono tracking-widest uppercase">
+            <div className="flex items-center gap-2">
+              <span>Design & Developed by</span>
+              <span className="text-[var(--accent)] font-bold">Krishan Kumar Awasthi</span>
+            </div>
           </div>
           <button
             onClick={scrollToTop}
