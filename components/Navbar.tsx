@@ -51,9 +51,9 @@ export default function Navbar() {
       <div className="hidden md:block bg-[var(--background-dark)] text-[var(--text-light)] py-2 px-6 z-50 relative">
         <div className="container-custom flex items-center justify-between">
           <div className="flex items-center gap-6 text-xs font-mono tracking-wide">
-            <a href="tel:+919893748655" className="flex items-center gap-2 hover:text-[var(--accent)] transition-colors">
+            <a href="tel:+919111004003" className="flex items-center gap-2 hover:text-[var(--accent)] transition-colors">
               <Phone size={11} className="text-[var(--accent)]" />
-              +91 9893748655
+              +91 9111004003
             </a>
             <span className="text-white/20">|</span>
             <a
@@ -98,8 +98,8 @@ export default function Navbar() {
                 <div className="absolute -top-0.5 -right-0.5 z-10 led led-gold" />
               </div>
               <div className="leading-none">
-                <p className="font-display text-[17px] font-bold tracking-tight text-[var(--text-primary)]">The Haveli</p>
-                <span className="font-mono text-[8.5px] font-bold tracking-[0.22em] text-[var(--accent)] uppercase">Resort & Restaurant</span>
+                <p className="font-display text-[19px] font-bold tracking-tight text-[var(--text-primary)]">The Haveli</p>
+                <span className="font-mono text-[9.5px] font-bold tracking-[0.22em] text-[var(--accent)] uppercase">Resort & Restaurant</span>
               </div>
             </a>
 
@@ -112,7 +112,7 @@ export default function Navbar() {
                   <a
                     key={link.href}
                     href={link.href}
-                    className={`relative px-3.5 py-2 text-[13px] font-medium rounded-lg transition-all duration-200 ${
+                    className={`relative px-3.5 py-2 text-[15px] font-semibold rounded-lg transition-all duration-200 ${
                       isActive
                         ? "text-[var(--accent)]"
                         : "text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--muted)]/50"
@@ -134,7 +134,7 @@ export default function Navbar() {
             {/* Right CTAs */}
             <div className="flex items-center gap-3">
               <a
-                href="tel:+919893748655"
+                href="tel:+919111004003"
                 className="hidden md:flex items-center gap-2 px-4 py-2 rounded-lg neu-button text-sm font-medium text-[var(--text-primary)]"
               >
                 <Phone size={14} className="text-[var(--accent)]" />
@@ -200,7 +200,7 @@ export default function Navbar() {
                 })}
                 <div className="pt-2 grid grid-cols-2 gap-3">
                   <a
-                    href="tel:+919893748655"
+                    href="tel:+919111004003"
                     onClick={() => setIsOpen(false)}
                     className="flex items-center justify-center gap-2 py-3 rounded-xl neu-button text-sm font-bold text-[var(--text-primary)]"
                   >

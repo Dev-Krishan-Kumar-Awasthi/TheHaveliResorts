@@ -16,7 +16,7 @@ const faqs = [
   
   {
     q: "Can I book the resort for a wedding or big event?",
-    a: "Absolutely! Our event hall accommodates up to 500 guests. We offer complete event management including décor, catering, lighting, and coordination. Contact us on WhatsApp at +91 9893748655 for event packages and pricing.",
+    a: "Absolutely! Our event hall accommodates up to 500 guests. We offer complete event management including décor, catering, lighting, and coordination. Contact us on WhatsApp at +91 9111004003 for event packages and pricing.",
   },
   {
     q: "How far is The Haveli Resort from Shivpuri city?",
@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "How do I confirm my booking?",
-    a: "The easiest way is to WhatsApp us at +91 9893748655 or call +91 7394044769. You can also fill the booking form below and we will confirm within 30 minutes. No advance payment is required for most bookings.",
+    a: "The easiest way is to WhatsApp us or call +91 9111004003. You can also fill the booking form below and we will confirm within 30 minutes. No advance payment is required for most bookings.",
   },
 ];
 
@@ -139,7 +139,7 @@ export default function FAQ() {
         >
           <p className="text-gray-500 text-sm mb-4">Still have questions?</p>
           <a
-            href="https://wa.me/919893748655?text=Hi%20I%20have%20a%20question%20about%20The%20Haveli%20Resort"
+            href="https://wa.me/919111004003?text=Hi%20I%20have%20a%20question%20about%20The%20Haveli%20Resort"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl font-bold text-sm text-[var(--background-dark)] transition-all duration-300 hover:opacity-90"

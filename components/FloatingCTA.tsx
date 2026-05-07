@@ -24,7 +24,7 @@ export default function FloatingCTA() {
         <>
           {/* WhatsApp Floating Button */}
           <motion.a
-            href="https://wa.me/919893748655?text=Hi%20I%20am%20interested%20in%20booking%20at%20The%20Haveli%20Resort"
+            href="https://wa.me/919111004003?text=Hi%20I%20am%20interested%20in%20booking%20at%20The%20Haveli%20Resort"
             target="_blank"
             rel="noopener noreferrer"
             className="fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-green-500 flex items-center justify-center shadow-[0_4px_20px_rgba(37,211,102,0.4)] hover:scale-110 transition-transform"
@@ -46,7 +46,7 @@ export default function FloatingCTA() {
             exit={{ y: 80, opacity: 0 }}
           >
             <a
-              href="tel:+919893748655"
+              href="tel:+919111004003"
               className="flex items-center gap-2 px-5 py-3 rounded-full bg-[var(--accent)] text-white shadow-[0_4px_20px_var(--accent-glow)] hover:scale-105 transition-transform"
             >
               <Phone size={16} className="animate-pulse" />

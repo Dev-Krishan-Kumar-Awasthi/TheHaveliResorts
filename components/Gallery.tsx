@@ -49,10 +49,9 @@ export default function Gallery() {
               return (
                 <motion.div
                   key={img.src}
-                  className={`group relative rounded-2xl overflow-hidden cursor-pointer ${
-                    isLarge ? "md:col-span-2 md:row-span-2" : ""
+                  className={`group relative rounded-2xl overflow-hidden cursor-pointer h-[180px] sm:h-auto ${
+                    isLarge ? "md:col-span-2 md:row-span-2 md:min-h-[400px]" : "md:min-h-[200px]"
                   }`}
-                  style={{ minHeight: isLarge ? "350px" : "200px" }}
                   initial={{ opacity: 0, scale: 0.95 }}
                   animate={inView ? { opacity: 1, scale: 1 } : {}}
                   transition={{ delay: i * 0.08, duration: 0.5 }}

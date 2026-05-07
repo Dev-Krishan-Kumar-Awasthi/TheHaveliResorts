@@ -101,7 +101,7 @@ export default function BookingForm() {
       `💰 *Estimated Total:* ${priceText}%0A%0A` +
       `💬 *Special Request:* ${formData.message || "None"}`;
 
-    window.open(`https://wa.me/919893748655?text=${msg}`, "_blank");
+    window.open(`https://wa.me/919111004003?text=${msg}`, "_blank");
     setSubmitted(true);
     setTimeout(() => setSubmitted(false), 6000);
   };
@@ -131,7 +131,7 @@ export default function BookingForm() {
             </div>
           </div>
           <a
-            href="https://wa.me/919893748655?text=Hi%20I%20want%20to%20book%20a%20room%20at%20The%20Haveli%20Resort"
+            href="https://wa.me/919111004003?text=Hi%20I%20want%20to%20book%20a%20room%20at%20The%20Haveli%20Resort"
             target="_blank"
             rel="noopener noreferrer"
             className="shrink-0 px-5 py-2.5 rounded-xl bg-green-500 text-white text-sm font-bold hover:bg-green-600 transition-colors"
@@ -184,7 +184,7 @@ export default function BookingForm() {
                 </label>
                 <input
                   type="tel" name="phone" value={formData.phone}
-                  onChange={handleChange} placeholder="9893748655"
+                  onChange={handleChange} placeholder="9111004003"
                   className="form-input" required id="booking-phone"
                   maxLength={13}
                 />

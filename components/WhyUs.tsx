@@ -104,11 +104,11 @@ export default function WhyUs() {
         </motion.div>
 
         {/* Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 items-stretch">
           {reasons.map((r, i) => (
             <motion.div
               key={r.title}
-              className="group relative neu-card p-8 overflow-hidden h-full flex flex-col"
+              className="group relative neu-card p-4 sm:p-8 overflow-hidden h-full flex flex-col"
               initial={{ opacity: 0, y: 40 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: i * 0.1, duration: 0.6 }}

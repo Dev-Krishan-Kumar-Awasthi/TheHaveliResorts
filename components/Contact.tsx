@@ -15,8 +15,8 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Call Us",
-    lines: ["+91 9893748655", "+91 7394044769"],
-    action: "tel:+919893748655",
+    lines: ["+91 9111004003"],
+    action: "tel:+919111004003",
     actionLabel: "Call Now",
   },
   {
@@ -158,7 +158,7 @@ export default function Contact() {
           transition={{ delay: 0.6, duration: 0.5 }}
         >
           <a
-            href="tel:+919893748655"
+            href="tel:+919111004003"
             className="neu-button flex items-center justify-center gap-3 py-5 px-6 rounded-xl group"
           >
             <Phone
@@ -170,7 +170,7 @@ export default function Contact() {
             </span>
           </a>
           <a
-            href="https://wa.me/919893748655"
+            href="https://wa.me/919111004003"
             target="_blank"
             rel="noopener noreferrer"
             className="neu-button-accent flex items-center justify-center gap-3 py-5 px-6 rounded-xl"

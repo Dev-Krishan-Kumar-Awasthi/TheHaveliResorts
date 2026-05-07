@@ -104,11 +104,11 @@ export default function Amenities() {
         </motion.div>
 
         {/* Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 items-stretch">
           {amenities.map((amenity, i) => (
             <motion.div
               key={amenity.title}
-              className="group relative rounded-2xl bg-[#3a3228]/60 backdrop-blur-sm border border-white/5 p-6 hover:border-[var(--accent)]/30 transition-all duration-300 hover:-translate-y-1 h-full flex flex-col"
+              className="group relative rounded-2xl bg-[#3a3228]/60 backdrop-blur-sm border border-white/5 p-4 sm:p-6 hover:border-[var(--accent)]/30 transition-all duration-300 hover:-translate-y-1 h-full flex flex-col"
               initial={{ opacity: 0, y: 30 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: i * 0.08, duration: 0.5 }}

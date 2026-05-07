@@ -22,7 +22,7 @@ export default function SwimmingPool() {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
         >
-          <div className="relative rounded-2xl overflow-hidden aspect-[21/9]">
+          <div className="relative rounded-2xl overflow-hidden aspect-[16/9] sm:aspect-[21/9]">
             <Image
               src="/images/swimming-pool.png"
               alt="Swimming Pool at The Haveli Resort"
@@ -59,7 +59,7 @@ export default function SwimmingPool() {
         </motion.div>
 
         {/* Feature Cards */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {[
             {
               icon: Waves,

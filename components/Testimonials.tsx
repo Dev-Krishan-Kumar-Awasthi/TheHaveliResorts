@@ -78,11 +78,11 @@ export default function Testimonials() {
         </motion.div>
 
         {/* Testimonial Cards */}
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
           {displayed.map((t, i) => (
             <motion.div
               key={t.name}
-              className="relative rounded-2xl bg-[#3a3228]/60 backdrop-blur-sm border border-white/5 p-6 group hover:border-[var(--accent)]/30 transition-all duration-300"
+              className="relative rounded-2xl bg-[#3a3228]/60 backdrop-blur-sm border border-white/5 p-5 sm:p-6 group hover:border-[var(--accent)]/30 transition-all duration-300"
               style={{ transform: `rotate(${i % 2 === 0 ? -0.5 : 0.5}deg)` }}
               initial={{ opacity: 0, y: 30 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -111,7 +111,7 @@ export default function Testimonials() {
                 ))}
               </div>
 
-              <p className="text-gray-300 text-sm leading-relaxed mb-6">
+              <p className="text-gray-300 text-base leading-relaxed mb-6">
                 &ldquo;{t.text}&rdquo;
               </p>
 

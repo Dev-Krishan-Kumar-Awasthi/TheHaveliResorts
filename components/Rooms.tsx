@@ -83,7 +83,7 @@ export default function Rooms() {
             Our <span className="text-[var(--accent)]">Rooms</span> & Suites
           </h2>
           <p className="text-[var(--text-secondary)] text-lg leading-[1.75] max-w-2xl mx-auto">
-            Relax in our beautiful and comfortable rooms, featuring modern amenities and Haveli charm.
+            Experience modern comfort and elegant design in our premium rooms and suites.
           </p>
         </motion.div>
 

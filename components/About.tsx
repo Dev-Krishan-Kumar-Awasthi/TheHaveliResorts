@@ -107,13 +107,10 @@ export default function About() {
             </h2>
             <div className="space-y-6 text-[var(--text-secondary)] text-lg leading-[1.8] max-w-xl">
               <p>
-                The Haveli Resort is a premium getaway located on the Jhansi-Shivpuri Highway in Karera. 
+                Experience the perfect blend of modern luxury and traditional hospitality at The Haveli Resort. Located on the Jhansi-Shivpuri Highway, we offer premium rooms and 100% pure vegetarian dining.
               </p>
               <p>
-                We offer modern comfort, elegant interiors, and warm hospitality. Enjoy a great meal at our pure vegetarian restaurant or cool off in our fun swimming pool with water slides.
-              </p>
-              <p>
-                Whether you are relaxing on a road trip, enjoying a family vacation, or planning a grand wedding, we promise you an unforgettable and comfortable stay.
+                Enjoy our refreshing swimming pool with water slides or host grand celebrations in our event hall. We guarantee a memorable stay for families and travelers alike.
               </p>
             </div>
 

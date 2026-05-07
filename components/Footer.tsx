@@ -120,7 +120,7 @@ export default function Footer() {
             </h4>
             <div className="space-y-4">
               <a
-                href="tel:+919893748655"
+                href="tel:+919111004003"
                 className="flex items-start gap-3 text-gray-400 text-sm hover:text-[var(--accent)] transition-colors group"
               >
                 <Phone
@@ -128,8 +128,7 @@ export default function Footer() {
                   className="text-[var(--accent)] mt-0.5 shrink-0"
                 />
                 <div>
-                  <p>+91 9893748655</p>
-                  <p>+91 7394044769</p>
+                  <p>+91 9111004003</p>
                 </div>
               </a>
               <div className="flex items-start gap-3 text-gray-400 text-sm">

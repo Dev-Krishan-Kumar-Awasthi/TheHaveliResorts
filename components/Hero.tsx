@@ -43,7 +43,7 @@ export default function Hero() {
         
         {/* Main Headline */}
         <motion.h1
-          className="font-display text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-white leading-[1.1] tracking-tight mb-8 drop-shadow-lg"
+          className="font-display text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold text-white leading-[1.1] tracking-tight mb-8 drop-shadow-lg"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 0.8 }}
@@ -67,7 +67,7 @@ export default function Hero() {
             Book Your Stay
           </a>
           <a
-            href="https://wa.me/919893748655?text=Hi%20I%20want%20to%20know%20more%20about%20The%20Haveli%20Resort"
+            href="https://wa.me/919111004003?text=Hi%20I%20want%20to%20know%20more%20about%20The%20Haveli%20Resort"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2.5 px-10 py-4 text-[15px] md:text-base font-bold tracking-[0.08em] uppercase rounded-full text-white backdrop-blur-md transition-all duration-300 hover:bg-white/20 hover:scale-105"
